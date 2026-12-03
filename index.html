@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Explore the college tech fest — events, competitions, workshops, schedule and registration." />
+  <title>TechNova 2026 | College Tech Fest</title>
+  <style>
+    :root{--bg:#080d1c;--panel:#111a30;--text:#f5f7ff;--muted:#aab5ce;--accent:#7c5cff;--cyan:#35d6e8;--line:rgba(255,255,255,.12)}
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth}
+    body{font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+    a{color:inherit;text-decoration:none}
+    .container{width:min(1120px,92%);margin:auto}
+    header{position:sticky;top:0;z-index:10;background:rgba(8,13,28,.86);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+    nav{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{font-size:1.25rem;font-weight:850;letter-spacing:.04em}.brand span{color:var(--cyan)}
+    .nav-links{display:flex;gap:25px;align-items:center;color:var(--muted);font-size:.94rem}
+    .nav-links a:hover{color:white}.menu-btn{display:none;background:none;border:0;color:white;font-size:1.5rem;cursor:pointer}
+    .btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 20px;border-radius:10px;background:linear-gradient(100deg,var(--accent),#4a8dff);color:white;font-weight:750;border:0;cursor:pointer;transition:transform .2s,filter .2s}
+    .btn:hover{transform:translateY(-2px);filter:brightness(1.12)}.btn-outline{background:transparent;border:1px solid var(--line)}
+    .hero{position:relative;overflow:hidden;padding:105px 0 90px;background:radial-gradient(ellipse at 80% 20%,rgba(124,92,255,.27),transparent 35%),radial-gradient(ellipse at 10% 80%,rgba(53,214,232,.15),transparent 32%)}
+    .hero:after{content:"";position:absolute;width:360px;height:360px;border:1px solid rgba(53,214,232,.18);border-radius:50%;right:-120px;bottom:-210px;box-shadow:0 0 0 35px rgba(53,214,232,.025),0 0 0 70px rgba(53,214,232,.02)}
+    .eyebrow{color:var(--cyan);font-size:.82rem;font-weight:800;letter-spacing:.18em;text-transform:uppercase}
+    h1{font-size:clamp(3rem,8vw,6.3rem);line-height:.98;letter-spacing:-.055em;margin:20px 0}
+    h1 span{background:linear-gradient(90deg,var(--cyan),#a99aff);-webkit-background-clip:text;background-clip:text;color:transparent}
+    .hero-copy{max-width:650px;color:var(--muted);font-size:1.1rem;margin-bottom:30px}
+    .hero-actions{display:flex;flex-wrap:wrap;gap:13px}.hero-meta{display:flex;gap:30px;flex-wrap:wrap;margin-top:48px;color:var(--muted)}.hero-meta strong{display:block;color:white;font-size:1.1rem}
+    section{padding:78px 0}.section-head{margin-bottom:32px}.section-head h2{font-size:clamp(2rem,4vw,3rem);letter-spacing:-.04em}.section-head p{color:var(--muted);margin-top:8px;max-width:650px}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{padding:25px;background:linear-gradient(145deg,rgba(255,255,255,.07),rgba(255,255,255,.025));border:1px solid var(--line);border-radius:18px}.card .icon{font-size:1.8rem}.card h3{margin:13px 0 7px}.card p{color:var(--muted);font-size:.95rem}.tag{display:inline-block;margin-top:16px;padding:5px 10px;border-radius:20px;background:rgba(124,92,255,.16);color:#c9bdff;font-size:.78rem;font-weight:700}
+    .about{display:grid;grid-template-columns:1.1fr .9fr;gap:35px;align-items:center}.about-panel{min-height:280px;border-radius:22px;padding:30px;background:linear-gradient(135deg,rgba(124,92,255,.25),rgba(53,214,232,.12));border:1px solid var(--line);display:flex;flex-direction:column;justify-content:space-between}.about-panel .big{font-size:4rem;font-weight:900;line-height:1}
+    .schedule{display:grid;gap:12px}.schedule-item{display:grid;grid-template-columns:130px 1fr auto;gap:18px;align-items:center;padding:18px 20px;border:1px solid var(--line);border-radius:14px;background:rgba(255,255,255,.035)}.schedule-item time{color:var(--cyan);font-weight:800}.schedule-item p{color:var(--muted);font-size:.9rem}
+    .cta{padding:42px;border-radius:22px;background:linear-gradient(110deg,rgba(124,92,255,.28),rgba(53,214,232,.13));border:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:25px}.cta p{color:var(--muted);margin-top:6px}
+    footer{padding:28px 0;border-top:1px solid var(--line);color:var(--muted);font-size:.9rem}.footer-inner{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    @media(max-width:800px){.grid{grid-template-columns:repeat(2,1fr)}.about{grid-template-columns:1fr}.nav-links{display:none;position:absolute;top:72px;left:0;right:0;padding:20px 4%;background:#0b1225;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start}.nav-links.open{display:flex}.menu-btn{display:block}.nav-cta{display:none}}
+    @media(max-width:560px){.hero{padding:78px 0 65px}.grid{grid-template-columns:1fr}section{padding:60px 0}.schedule-item{grid-template-columns:1fr;gap:4px}.cta{padding:28px;align-items:flex-start;flex-direction:column}.hero-meta{gap:18px}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <nav aria-label="Main navigation">
+        <a class="brand" href="#home">TECH<span>NOVA</span></a>
+        <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+        <div class="nav-links" id="navLinks">
+          <a href="#home">Home</a><a href="#about">About</a><a href="#events">Events</a><a href="#schedule">Schedule</a><a href="#contact">Contact</a>
+        </div>
+        <a class="btn nav-cta" href="#register">Register Now</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container">
+        <p class="eyebrow">The annual college technology festival · 2026</p>
+        <h1>Imagine.<br /><span>Innovate. Inspire.</span></h1>
+        <p class="hero-copy">One campus. Countless ideas. Join students, creators and technology enthusiasts for a celebration of innovation, competition and collaboration.</p>
+        <div class="hero-actions"><a class="btn" href="#register">Explore Registration</a><a class="btn btn-outline" href="#events">Discover Events</a></div>
+        <div class="hero-meta">
+          <div><strong>2 Days</strong><span>Of innovation</span></div>
+          <div><strong>10+ Events</strong><span>Challenges & workshops</span></div>
+          <div><strong>1 Community</strong><span>Endless possibilities</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="container about">
+        <div>
+          <div class="section-head"><p class="eyebrow">About the fest</p><h2>Where ideas become experiences.</h2><p>TechNova brings together curious minds to learn, build, compete and connect. Take part in hands-on activities, meet fellow innovators and showcase what you can create.</p></div>
+          <a class="btn btn-outline" href="#events">View all events</a>
+        </div>
+        <div class="about-panel"><p class="eyebrow">Create · Collaborate · Celebrate</p><div class="big">Your<br />next big<br /><span style="color:var(--cyan)">idea.</span></div><p style="color:var(--muted)">A platform for every problem-solver, designer, developer and dreamer.</p></div>
+      </div>
+    </section>
+
+    <section id="events">
+      <div class="container">
+        <div class="section-head"><p class="eyebrow">Get involved</p><h2>Events & experiences</h2><p>Replace these sample events with the competitions and workshops planned by your organizing team.</p></div>
+        <div class="grid">
+          <article class="card"><div class="icon">💻</div><h3>CodeSprint</h3><p>Put your programming and problem-solving skills to the test in a timed coding challenge.</p><span class="tag">Coding Competition</span></article>
+          <article class="card"><div class="icon">🤖</div><h3>RoboWars</h3><p>Design, build and compete with a robot in an exciting engineering challenge.</p><span class="tag">Robotics</span></article>
+          <article class="card"><div class="icon">🎨</div><h3>UI/UX Arena</h3><p>Turn a creative brief into a clear, engaging and user-friendly interface.</p><span class="tag">Design Challenge</span></article>
+          <article class="card"><div class="icon">🧠</div><h3>Tech Quiz</h3><p>Team up and test your knowledge of technology, science and digital culture.</p><span class="tag">Quiz</span></article>
+          <article class="card"><div class="icon">🚀</div><h3>Project Expo</h3><p>Showcase your project, explain your approach and get feedback from visitors.</p><span class="tag">Exhibition</span></article>
+          <article class="card"><div class="icon">🎤</div><h3>Tech Talks</h3><p>Learn from speakers and explore emerging ideas, tools and career pathways.</p><span class="tag">Workshop & Talks</span></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="schedule">
+      <div class="container">
+        <div class="section-head"><p class="eyebrow">Save the dates</p><h2>Event schedule</h2><p>Sample schedule — update the dates, timings and venues before publishing.</p></div>
+        <div class="schedule">
+          <div class="schedule-item"><time>09:00 AM</time><div><strong>Opening ceremony</strong><p>Welcome address and festival kickoff</p></div><span class="tag">Main Stage</span></div>
+          <div class="schedule-item"><time>10:00 AM</time><div><strong>Competitions begin</strong><p>Coding, robotics and design challenges</p></div><span class="tag">Labs & Arena</span></div>
+          <div class="schedule-item"><time>01:00 PM</time><div><strong>Workshops & tech talks</strong><p>Interactive learning sessions</p></div><span class="tag">Seminar Hall</span></div>
+          <div class="schedule-item"><time>03:30 PM</time><div><strong>Project showcase</strong><p>Explore student projects and prototypes</p></div><span class="tag">Exhibition Area</span></div>
+          <div class="schedule-item"><time>05:00 PM</time><div><strong>Results & closing</strong><p>Prize distribution and closing ceremony</p></div><span class="tag">Main Stage</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="register">
+      <div class="container">
+        <div class="cta"><div><p class="eyebrow">Be part of the experience</p><h2>Ready to make something amazing?</h2><p>Registration details will be announced by the organizing team.</p></div><a class="btn" href="mailto:techfest@example.com?subject=TechNova%20Registration%20Enquiry">Register / Enquire</a></div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact"><div class="container footer-inner"><span>© 2026 TechNova · College Tech Fest</span><span>Contact: <a href="mailto:techfest@example.com">techfest@example.com</a></span><span>Made by the Tech Fest Team</span></div></footer>
+  <script>
+    const menuBtn = document.getElementById('menuBtn');
+    const navLinks = document.getElementById('navLinks');
+    menuBtn.addEventListener('click', () => {
+      const isOpen = navLinks.classList.toggle('open');
+      menuBtn.setAttribute('aria-expanded', String(isOpen));
+    });
+    navLinks.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+      navLinks.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded', 'false');
+    }));
+  </script>
+</body>
+</html>
